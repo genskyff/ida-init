@@ -6,7 +6,7 @@ A small interactive Windows utility for initializing IDA 9.x.
 
 - Disable automatic update checks, update downloads, and Lumina.
 - Optionally configure IDA to use its bundled Python installation.
-- Optionally create an `IDA` desktop shortcut.
+- Optionally create an `IDA Pro` desktop shortcut.
 - Preview every change without modifying the system.
 
 ## Usage
